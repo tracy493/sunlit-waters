@@ -17,15 +17,9 @@ Two goldfish swim in an open glass bowl. Drag it across the table and stop short
 | **Window light** | Move the sun from morning to evening and follow the shadow and caustics. |
 | **Change view** / **Pause** | Cycle through three camera positions / pause or resume the animation. |
 
-## Run locally
+## Experience it online
 
-Download the repository or clone it. In its root directory, run:
-
-```sh
-node serve.mjs
-```
-
-Open **http://127.0.0.1:8327/** in a WebGL 2 browser. No install, API key or build step is needed. Serve the files over HTTP rather than opening the HTML directly: the scene fetches a binary animation atlas. To host elsewhere, copy `index.html`, `style.css`, `bowl.js`, `water-motion.js`, `assets/` and `LICENSE` to a static host.
+**[Open Sunlit Waters](https://sunlit-waters.pages.dev/)** — explore and interact directly in your browser; no download or local setup is needed. Share this link to let others try it.
 
 ## Inside the bowl
 
