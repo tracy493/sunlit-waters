@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="An interactive glass bowl with two goldfish, moving water and sunlight caustics.">
+<title>Sunlit Waters | A Glass Bowl</title>
+<link rel="author" href="assets/CREDITS.md">
+<link rel="stylesheet" href="style.css">
+<script defer src="water-motion.js"></script>
+<script defer src="bowl.js"></script>
+</head>
+<body>
+<main>
+  <canvas id="c" aria-label="A round glass bowl with two goldfish swimming in sunlight"></canvas>
+  <div class="scene-ui">
+  <section class="controls" aria-label="Scene controls">
+    <div class="sunlight">
+      <label for="sun">Window light</label><output id="clock" for="sun">8:15</output>
+      <input id="sun" type="range" min="0" max="1" step="0.001" value="0.063">
+    </div>
+    <div class="actions">
+      <button id="ripple" type="button">Add a drop</button>
+      <button id="view" type="button">Change view</button>
+      <button id="pause" type="button" aria-pressed="false">Pause</button>
+    </div>
+  </section>
+  <footer><p><span>Drag the table to orbit. Drag the bowl to stir.</span> <span>Scroll to spin. Tap the bowl for ripples.</span></p></footer>
+  </div>
+  <div id="loading" role="status">Preparing the scene...</div>
+  <div id="err" role="alert">This scene needs a browser with WebGL 2.</div>
+</main>
+</body>
+</html>
+
+
